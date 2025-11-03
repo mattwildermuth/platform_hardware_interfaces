@@ -27,6 +27,7 @@ aidl_interface {
             ],
         },
     },
+    recovery_available: true,
     versions: ["1"],
     min_sdk_version: "35",
 }

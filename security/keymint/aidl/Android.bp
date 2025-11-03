@@ -33,6 +33,7 @@ aidl_interface {
             ],
         },
     },
+    recovery_available: true,
     versions_with_info: [
         {
             version: "1",
